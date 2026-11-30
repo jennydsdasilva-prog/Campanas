@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OP × Agaval · Family Run</title>
+<meta name="description" content="Parrilla de contenido de Ocean Pacific para Agaval: Family Run Festival Medellín, 6 de diciembre.">
+<meta property="og:title" content="OP × Agaval · Family Run Festival Medellín">
+<meta property="og:image" content="https://jennydsdasilva-prog.github.io/Campanas/op-family-run-agaval/img/f/p12.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
+<style>
+/* Parrilla de publicación OP para Agaval: cada post es una fila con su orden, fecha, copy listo para copiar y las piezas en el orden del carrusel. */
+:root{
+  --bg:#f7f2ef; --surface:#ffffff; --raise:#efe5e0; --ink:#231a19; --muted:#6f6360; --line:#e7dcd6;
+  --red:#b3261e; --red-ink:#a3221b; --on-red:#ffffff; --deep:#5c1d22; --r:10px;
+  --display:"Futura","Jost","Avenir Next",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171111; --surface:#221919; --raise:#2d2120; --ink:#f5eeec; --muted:#ad9f9c; --line:#3a2c2a;
+  --red:#e0574c; --red-ink:#f07a70; --on-red:#1a0d0c; --deep:#9c3b40; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171111; --surface:#221919; --raise:#2d2120; --ink:#f5eeec; --muted:#ad9f9c; --line:#3a2c2a;
+  --red:#e0574c; --red-ink:#f07a70; --on-red:#1a0d0c; --deep:#9c3b40; color-scheme:dark}
+html{-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--display);line-height:1.5}
+img{max-width:100%}[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;line-height:1.05;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
+.eyebrow{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.mark{font-family:var(--display);font-size:1.2rem;font-weight:600}
+.mark small{font-size:.8rem;color:var(--muted);font-weight:500;margin-left:8px;letter-spacing:.04em}
+.bar nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.bar nav a{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--muted);padding:6px 10px;border-radius:999px;white-space:nowrap}
+.bar nav a:hover{color:var(--ink);background:var(--raise)}
+
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;padding-block:56px 36px;align-items:end}
+.intro h1{font-size:clamp(2.6rem,6.4vw,5rem)}
+.intro h1 .x{color:var(--red-ink)}
+.lede{font-size:1.08rem;color:var(--muted);margin:16px 0 0;max-width:56ch}
+.lede b{color:var(--ink);font-weight:600}
+.event{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.event span{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:500}
+.how{background:var(--deep);color:#fff;border-radius:var(--r);padding:22px 24px}
+.how h2{font-size:1.25rem;margin-bottom:12px}
+.how ol{margin:0;padding-left:20px;display:grid;gap:8px;font-size:.95rem}
+.how b{font-weight:600}
+
+.timeline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-bottom:12px}
+.timeline a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.timeline a:hover{border-color:var(--red)}
+.timeline img{width:64px;aspect-ratio:4/5;object-fit:cover;border-radius:6px;display:block}
+.timeline .n{font-size:.78rem;font-weight:700;color:var(--red-ink);letter-spacing:.08em}
+.timeline .d{display:block;font-weight:600;font-size:1.02rem}
+.timeline .k{display:block;font-size:.8rem;color:var(--muted)}
+
+.post{display:grid;grid-template-columns:360px minmax(0,1fr);gap:36px;padding-block:52px;border-top:1px solid var(--line);scroll-margin-top:70px}
+.pmeta{display:flex;flex-direction:column;gap:14px;min-width:0}
+.pnum{display:flex;align-items:baseline;gap:12px}
+.pnum .n{font-size:3.2rem;font-weight:700;color:var(--red-ink);line-height:.9;font-variant-numeric:tabular-nums}
+.pnum .date{font-size:1.15rem;font-weight:600}
+.pnum .date small{display:block;font-size:.8rem;font-weight:500;color:var(--muted)}
+.chip{align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--raise);color:var(--ink);border-radius:999px;padding:4px 12px}
+.post h3{font-size:1.7rem}
+.cap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.cap .k{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.cap p{margin:0;white-space:pre-line;font-size:.98rem}
+.cap p mark{background:color-mix(in srgb,var(--red) 16%,transparent);color:inherit;border-radius:3px;padding:0 2px}
+.copy{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;font:inherit;font-size:.72rem;font-weight:600;letter-spacing:.04em;text-transform:none;padding:3px 12px;cursor:pointer}
+.copy:hover{border-color:var(--red)}
+.dlrow{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:var(--on-red);border-radius:999px;padding:9px 16px;font-size:.88rem;font-weight:600;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.07)}
+.btn svg{width:16px;height:16px}
+
+.slides{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;min-width:0;scrollbar-width:thin}
+.slide{flex:0 0 clamp(220px,26vw,300px);scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;margin:0}
+.slide button{border:0;padding:0;background:var(--raise);border-radius:var(--r);overflow:hidden;cursor:zoom-in;display:block;position:relative}
+.slide img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .4s ease}
+.slide button:hover img{transform:scale(1.02)}
+.slide .sn{position:absolute;top:8px;left:8px;background:rgba(20,10,10,.72);color:#fff;font-size:.72rem;font-weight:700;border-radius:999px;padding:2px 9px}
+.slide figcaption{display:flex;justify-content:space-between;gap:8px;font-size:.82rem;color:var(--muted)}
+.slide figcaption a{color:var(--red-ink);font-weight:600;text-decoration:none;white-space:nowrap}
+.hint{font-size:.8rem;color:var(--muted);margin-top:6px}
+.video video{width:100%;aspect-ratio:16/9;background:#000;border-radius:var(--r);display:block}
+.video{display:flex;flex-direction:column;gap:10px;min-width:0}
+
+.contact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-block:44px;border-top:1px solid var(--line)}
+.contact h2{grid-column:1/-1;font-size:2rem}
+.fact{border-top:2px solid var(--red);padding-top:10px;font-size:.95rem}
+.fact .k{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.fact small{display:block;color:var(--muted)}
+footer{border-top:1px solid var(--line)}
+footer .wrap{padding-block:22px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:.74rem;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+
+.lb{position:fixed;inset:0;z-index:30;background:rgba(18,10,10,.95);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:56px 64px 20px}
+.lb img{max-width:100%;max-height:calc(100vh - 130px);object-fit:contain;border-radius:4px}
+.lb .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:center;color:#fff;font-size:.9rem}
+.lb .row a{background:#fff;color:var(--deep);border-radius:999px;padding:8px 16px;font-weight:600;text-decoration:none}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:999px;width:42px;height:42px;font-size:1.3rem;cursor:pointer}
+.lb .x{top:12px;right:12px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
+
+@media (max-width:980px){
+  .intro{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:36px}
+  .timeline{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .post{grid-template-columns:minmax(0,1fr);gap:22px;padding-block:40px}
+  .contact{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .bar nav{display:none}
+}
+@media (max-width:560px){
+  .timeline{grid-template-columns:minmax(0,1fr)}
+  .slide{flex-basis:72vw}
+  .contact{grid-template-columns:minmax(0,1fr)}
+  .lb{padding:56px 12px 16px}.lb .pv,.lb .nx{top:auto;bottom:16px}
+  .mark small{display:none}
+}
+@media (prefers-reduced-motion:reduce){.slide img{transition:none}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <div class="mark">OP × Agaval <small>Family Run Festival</small></div>
+  <nav aria-label="Posts"><a href="#post-1">01</a><a href="#post-2">02</a><a href="#post-3">03</a><a href="#post-4">04</a><a href="#contactos">Contactos</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="intro">
+    <div>
+      <div class="eyebrow">Ocean Pacific · Contenido para aliados</div>
+      <h1>Family Run<br>con OP <span class="x">×</span> Agaval</h1>
+      <p class="lede">Una parrilla de 4 publicaciones para invitar a las familias de Medellín al <b>Family Run Festival</b> y recordarles dónde conseguir sus OP: <b>en Agaval</b>. Cada copy ya está adaptado y listo para copiar.</p>
+      <div class="event"><span>6 de diciembre</span><span>Medellín</span><span>Corre a tu ritmo</span></div>
+    </div>
+    <div class="how">
+      <h2>Cómo publicar</h2>
+      <ol>
+        <li>Publica <b>en el orden numerado</b>, en las fechas sugeridas.</li>
+        <li>Sube las piezas de cada carrusel <b>en el orden mostrado</b> (1, 2, 3…).</li>
+        <li>Usa el botón <b>Copiar</b> para pegar el copy tal cual.</li>
+        <li>Publica como <b>colaboración</b> con @op_latam y etiqueta a @op.colombia.</li>
+      </ol>
+    </div>
+  </section>
+
+  <nav class="timeline" id="timeline" aria-label="Orden de publicación"></nav>
+  <div id="posts"></div>
+
+  <section class="contact" id="contactos">
+    <h2>Contactos</h2>
+    <div class="fact"><div class="k">Gerencia de Mercadeo</div>Jenny Da Silva<small>jennyds@piazza.com.pa</small></div>
+    <div class="fact"><div class="k">Ejecutiva Mercadeo Digital</div>Michelle Quiñones<small>michelle.q@piazza.com.pa</small></div>
+    <div class="fact"><div class="k">VP de relaciones B2B</div>Clara Sofía Flórez<small>clarasofia@piazza.com.pa</small></div>
+    <div class="fact"><div class="k">Instagram</div>@op_latam · @op.colombia<small>¡Envíanos collab!</small></div>
+  </section>
+</main>
+<footer><div class="wrap"><span>Ocean Pacific Footwear · Noviembre 2026</span><span>Consultas: socialmedia@piazza.com.pa</span></div></footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Pieza en grande">
+  <button class="x" id="lbx" type="button" aria-label="Cerrar">×</button>
+  <button class="pv" id="lbp" type="button" aria-label="Anterior">‹</button>
+  <img id="lbi" alt="">
+  <div class="row"><span id="lbc"></span><a id="lbd" href="#" download>Descargar en alta</a></div>
+  <button class="nx" id="lbn" type="button" aria-label="Siguiente">›</button>
+</div>
+
+<script>
+const POSTS=[
+ {date:"Lun 1 dic",when:"Arranque",type:"Video 16:9",title:"Corre en familia, a tu ritmo",video:"hero",
+  copy:"Este Family Run Fest, corre en familia, pero siempre a tu ritmo.\n¡Compra tus OP en Agaval y nos vemos el 6 de diciembre en Medellín!\n@op.colombia @op_latam"},
+ {date:"Mar 2 dic",when:"Inspiración",type:"Carrusel · 5",title:"Cada quien a su ritmo",ids:["p8","p9","p10","p11","p12"],
+  copy:"Porque correr juntos no significa correr igual, sino disfrutar del camino en familia.\nCompra tus OP en Agaval y vive el Family Run Medellín a tu ritmo.\nCada quien a su ritmo. ¡Todos en familia!\n@op.colombia @op_latam"},
+ {date:"Mié 3 dic",when:"Premios",type:"Carrusel · 3",title:"Familia que corre unida",ids:["p14","p15","p16"],
+  copy:"Las familias que corran el Family Run usando sus OP ¡participan por premios!\nCompra tus OP en Agaval y nos vemos este 6 de diciembre en Medellín.\n@op.colombia @op_latam"},
+ {date:"Jue 4 dic",when:"Recordatorio",type:"Carrusel · 2",title:"¡Faltan 2 días!",ids:["p18","p19"],
+  copy:"¡Faltan 2 días! Familia, vengan con sus OP: queremos ver sus fotos del Family Run corriendo a su ritmo.\n¿Aún no tienes las tuyas? Cómpralas en Agaval. ¡Nos vemos!\n@op.colombia @op_latam"}
+];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const hl=s=>esc(s).replace(/(Compra tus OP en Agaval|Cómpralas en Agaval)/g,"<mark>$1</mark>");
+const DL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>';
+const tl=document.getElementById("timeline"),host=document.getElementById("posts");
+POSTS.forEach((p,i)=>{
+  const n=String(i+1).padStart(2,"0"),thumb=p.video?"img/poster-hero.jpg":`img/t/${p.ids[0]}.jpg`;
+  tl.insertAdjacentHTML("beforeend",`<a href="#post-${i+1}"><img src="${thumb}" alt=""><span><span class="n">POST ${n}</span><span class="d">${esc(p.date)}</span><span class="k">${esc(p.type)} · ${esc(p.when)}</span></span></a>`);
+  const a=document.createElement("article");a.className="post";a.id="post-"+(i+1);
+  const dls=p.video
+    ?`<a class="btn" href="vidhq/hero.mp4" download="OP-Family-Run-post-01-video.mp4">${DL}Descargar video en alta</a>`
+    :`<a class="btn" href="zip/OP-Family-Run-post-${n}.zip" download>${DL}Descargar carrusel (.zip)</a>`;
+  const media=p.video
+    ?`<div class="video"><video controls playsinline preload="metadata" poster="img/poster-hero.jpg" src="vid/hero.mp4"></video></div>`
+    :`<div><div class="slides">${p.ids.map((id,j)=>`<figure class="slide"><button type="button" data-p="${i}" data-s="${j}" aria-label="Ver slide ${j+1} en grande"><img loading="lazy" src="img/t/${id}.jpg" width="720" height="900" alt="Post ${n}, slide ${j+1}"><span class="sn">${j+1}/${p.ids.length}</span></button><figcaption><span>Slide ${j+1}</span><a href="hq/${id}.jpg" download="OP-Family-Run-post-${n}-slide-${j+1}.jpg">Alta ↓</a></figcaption></figure>`).join("")}</div>${p.ids.length>2?'<div class="hint">Desliza para ver el carrusel completo →</div>':''}</div>`;
+  a.innerHTML=`<div class="pmeta"><div class="pnum"><span class="n">${n}</span><span class="date">${esc(p.date)}<small>${esc(p.when)}</small></span></div><span class="chip">${esc(p.type)}</span><h3>${esc(p.title)}</h3><div class="cap"><div class="k">Copy <button class="copy" type="button" data-copy="${i}">Copiar</button></div><p>${hl(p.copy)}</p></div><div class="dlrow">${dls}</div></div>${media}`;
+  host.appendChild(a);
+});
+document.addEventListener("click",e=>{
+  const c=e.target.closest("[data-copy]");
+  if(c){const t=POSTS[+c.dataset.copy].copy;const ok=()=>{c.textContent="Copiado";setTimeout(()=>c.textContent="Copiar",1600)};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok).catch(()=>sel(c));else sel(c);return}
+  const s=e.target.closest("[data-s]");if(s)openLb(+s.dataset.p,+s.dataset.s);
+});
+function sel(c){const r=document.createRange();r.selectNodeContents(c.closest(".cap").querySelector("p"));const g=getSelection();g.removeAllRanges();g.addRange(r)}
+const lb=document.getElementById("lb");let P=0,S=0,last=null;
+function show(){const p=POSTS[P],id=p.ids[S],n=String(P+1).padStart(2,"0");
+  document.getElementById("lbi").src=`img/f/${id}.jpg`;document.getElementById("lbi").alt=`Post ${n}, slide ${S+1}`;
+  document.getElementById("lbc").textContent=`Post ${n} · Slide ${S+1} de ${p.ids.length}`;
+  const d=document.getElementById("lbd");d.href=`hq/${id}.jpg`;d.setAttribute("download",`OP-Family-Run-post-${n}-slide-${S+1}.jpg`)}
+function openLb(p,s){last=document.activeElement;P=p;S=s;show();lb.hidden=false;document.body.style.overflow="hidden";document.getElementById("lbx").focus()}
+function closeLb(){lb.hidden=true;document.body.style.overflow="";last&&last.focus()}
+const step=k=>{const L=POSTS[P].ids.length;S=(S+k+L)%L;show()};
+document.getElementById("lbx").onclick=closeLb;document.getElementById("lbp").onclick=()=>step(-1);document.getElementById("lbn").onclick=()=>step(1);
+lb.addEventListener("click",e=>{if(e.target===lb)closeLb()});
+document.addEventListener("keydown",e=>{if(lb.hidden)return;if(e.key==="Escape")closeLb();if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
+</script>
+<style>
+.vbig{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;border:1px solid currentColor;background:transparent;color:inherit;border-radius:999px;padding:6px 14px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;opacity:.9}
+.vmodal{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.93);display:flex;align-items:center;justify-content:center;padding:16px}
+.vmodal video{max-height:calc(100vh - 40px);max-width:min(100%,1600px);border-radius:8px;background:#000}
+.vmodal .vx{position:absolute;top:14px;right:14px;border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:999px;width:42px;height:42px;font-size:1.4rem;cursor:pointer}
+</style>
+<script>
+(function(){let m=null,last=null;
+function close(){if(!m)return;m.querySelector("video").pause();m.remove();m=null;document.body.style.overflow="";last&&last.focus()}
+function open(src,poster,btn){document.querySelectorAll("video").forEach(x=>x.pause());last=btn;m=document.createElement("div");m.className="vmodal";m.setAttribute("role","dialog");m.setAttribute("aria-modal","true");m.setAttribute("aria-label","Video");
+ m.innerHTML='<button class="vx" type="button" aria-label="Cerrar">×</button><video controls autoplay playsinline preload="auto"></video>';const v=m.querySelector("video");v.src=src;if(poster)v.poster=poster;
+ m.addEventListener("click",e=>{if(e.target===m)close()});m.querySelector(".vx").onclick=close;document.body.appendChild(m);document.body.style.overflow="hidden";v.play().catch(()=>{});m.querySelector(".vx").focus()}
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&m)close()});
+document.querySelectorAll("video").forEach(v=>{const b=document.createElement("button");b.type="button";b.className="vbig";b.innerHTML="&#9654; Ver en grande";b.onclick=()=>open(v.currentSrc||v.getAttribute("src"),v.getAttribute("poster"),b);v.insertAdjacentElement("afterend",b)});
+})();
+</script>
+</body>
+</html>
